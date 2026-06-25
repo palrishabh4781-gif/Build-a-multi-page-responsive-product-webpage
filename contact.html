@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- charset="UTF-8" → batata hai ki page me text UTF‑8 encoding use karega. like special characters support -->
+<meta charset="UTF-8">
+<!-- HTML meta tag hai jo mainly responsive design ke liye  -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+body{
+background:white:
+}
+.container{
+width:50%;
+margin:30px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba;
+}
+h1{
+text-align:center;
+margin-bottom:20px;
+color:blue;
+}
+label{
+font-weight:bold;
+display:block;
+margin-top:10px;
+}
+input,select,textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+}
+.radio-group,.checkbox-group{
+margin-top:10px;
+}
+button{
+padding:10px 20px;
+background:#0d6efd;
+color:white;
+border:none;
+margin-right:10px;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>User Registration Form</h1>
+<form>
+<label>Full Name</label>
+<input type="text" required>
+<label>Email</label>
+<input type="email" required>
+<label>Phone Number</label>
+<input type="tel" required>
+<label>Select Date</label>
+<input type="date" required>
+<label>Select Plan</label>
+<select required>
+<option value="">Choose Plan</option>
+<option>Basic</option>
+<option>Professional</option>
+<option>Enterprise</option>
+</select>
+<label>Gender</label>
+<div class="radio-group">
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</div>
+<br>
+<label>Interests</label>
+<div class="checkbox-group">
+<input type="checkbox"> Analytics
+<input type="checkbox"> Marketing
+<input type="checkbox"> AI
+</div>
+<br>
+<label>Message</label>
+<textarea rows="5"></textarea>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</form>
+</div>
+</body>
+</html>
+
